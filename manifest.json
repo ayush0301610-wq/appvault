@@ -1,0 +1,16 @@
+{
+  "background_color": "#10101a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "APPVAULT",
+  "orientation": "portrait",
+  "scope": "/appvault/",
+  "short_name": "APPVAULT",
+  "start_url": "/appvault/",
+  "theme_color": "#151a10",
+  "id": "appvault",
+  "lang": "en",
+  "categories": [
+    "education"
+  ]
+}
