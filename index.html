@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <title>APPVAULT — Study Websites</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b14;
+      --panel: #111827;
+      --panel-border: rgba(148,163,184,.16);
+      --text: #f8fafc;
+      --muted: #9aa8bd;
+      --accent: #7c8cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 50% -20%, rgba(67, 83, 170, .25), transparent 55%),
+        var(--bg);
+    }
+    .wrap { width: min(1120px, calc(100% - 36px)); margin: 0 auto; padding: 42px 0 56px; }
+    header { text-align: center; margin-bottom: 34px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: clamp(30px, 5vw, 46px); font-weight: 850; letter-spacing: .08em;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 42px; height: 42px;
+      border: 1px solid rgba(129,140,248,.6); border-radius: 13px;
+      color: #a5b4fc; background: rgba(99,102,241,.14);
+      font-size: 22px; letter-spacing: 0;
+    }
+    .subtitle { margin: 12px 0 0; color: var(--muted); font-size: 15px; }
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin: 34px 2px 16px;
+    }
+    .section-head h1 { margin: 0; font-size: 19px; letter-spacing: .01em; }
+    .count {
+      color: #c7d2fe; background: rgba(99,102,241,.13);
+      border: 1px solid rgba(129,140,248,.22); border-radius: 999px;
+      padding: 6px 11px; font-size: 12px; font-weight: 700;
+    }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px; }
+    .site-card {
+      display: flex; flex-direction: column; min-width: 0; padding: 14px;
+      color: inherit; text-decoration: none; border-radius: 21px;
+      border: 1px solid var(--panel-border);
+      background: linear-gradient(155deg, rgba(30,41,59,.88), rgba(15,23,42,.94));
+      box-shadow: 0 14px 38px rgba(0,0,0,.18);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .site-card:hover, .site-card:focus-visible {
+      transform: translateY(-4px); border-color: rgba(129,140,248,.55);
+      box-shadow: 0 18px 42px rgba(0,0,0,.3);
+      outline: none;
+    }
+    .logo-frame {
+      overflow: hidden; width: 100%; aspect-ratio: 1 / 1; border-radius: 15px;
+      background: #050812; border: 1px solid rgba(255,255,255,.08);
+    }
+    .logo-frame img { width: 100%; height: 100%; display: block; object-fit: cover; }
+    .site-name { margin: 15px 2px 5px; font-size: 16px; line-height: 1.3; font-weight: 760; }
+    .status {
+      display: inline-flex; align-self: flex-start; margin: 8px 2px 2px;
+      padding: 7px 10px; border-radius: 9px; font-size: 11px;
+      font-weight: 750; letter-spacing: .015em; line-height: 1.25;
+    }
+    .none { color: #b9f6d0; background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.22); }
+    .required { color: #fde68a; background: rgba(245,158,11,.12); border: 1px solid rgba(245,158,11,.24); }
+    .open-hint { color: var(--muted); font-size: 12px; margin: 12px 2px 2px; }
+    footer { margin-top: 32px; text-align: center; color: #718096; font-size: 12px; }
+    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 480px) {
+      .wrap { width: min(100% - 24px, 440px); padding-top: 30px; }
+      .grid { gap: 11px; }
+      .site-card { padding: 10px; border-radius: 16px; }
+      .logo-frame { border-radius: 11px; }
+      .site-name { font-size: 14px; }
+      .status { font-size: 10px; padding: 6px 7px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand"><span class="brand-mark">A</span><span>APPVAULT</span></div>
+      <p class="subtitle">Your study websites, collected in one place.</p>
+    </header>
+
+    <div class="section-head">
+      <h1>Study collection</h1>
+      <span class="count">4 websites</span>
+    </div>
+
+    <section class="grid" aria-label="Study websites">
+      <a class="site-card" href="https://studystark.cc/" target="_blank" rel="noopener noreferrer" aria-label="Open Study Stark (Peedablu)">
+        <div class="logo-frame"><img src="assets/study-stark.png" alt="Study Stark custom logo"></div>
+        <div class="site-name">STUDY STARK (PEEDABLU)</div>
+        <span class="status none">No key generation</span>
+        <span class="open-hint">Tap to open website ↗</span>
+      </a>
+
+      <a class="site-card" href="https://web.pwmarco.xyz" target="_blank" rel="noopener noreferrer" aria-label="Open PW Marco">
+        <div class="logo-frame"><img src="assets/pw-marco.png" alt="PW Marco custom logo"></div>
+        <div class="site-name">PW MARCO</div>
+        <span class="status none">No key generation</span>
+        <span class="open-hint">Tap to open website ↗</span>
+      </a>
+
+      <a class="site-card" href="http://studyfarm.cv" target="_blank" rel="noopener noreferrer" aria-label="Open Study Farm">
+        <div class="logo-frame"><img src="assets/study-farm.png" alt="Study Farm custom logo"></div>
+        <div class="site-name">STUDY FARM</div>
+        <span class="status required">Key generation required</span>
+        <span class="open-hint">Tap to open website ↗</span>
+      </a>
+
+      <a class="site-card" href="http://ogedupro.xyz" target="_blank" rel="noopener noreferrer" aria-label="Open OG EDU PRO">
+        <div class="logo-frame"><img src="assets/og-edu-pro.png" alt="OG EDU PRO custom logo"></div>
+        <div class="site-name">OG EDU PRO</div>
+        <span class="status required">Key generation required</span>
+        <span class="open-hint">Tap to open website ↗</span>
+      </a>
+    </section>
+
+    <footer>APPVAULT · Four selected study websites</footer>
+  </main>
+</body>
+</html>
